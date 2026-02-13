@@ -1,0 +1,11 @@
+routing:
+  countries:
+    enabled: true
+    url: https://raw.githubusercontent.com/mledoze/countries/master/countries.json
+    refresh-interval-ms: 86400000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
